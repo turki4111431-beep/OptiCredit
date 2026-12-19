@@ -1,0 +1,66 @@
+{
+  "codex_cli": "codex-cli 0.179.0-alpha.5.1",
+  "model": "CLI default with user config disabled",
+  "rows": [
+    {
+      "case": "conversation",
+      "variant": "baseline",
+      "passes": true,
+      "skill_read_in_command_trace": false,
+      "command_items": 0,
+      "input_tokens": 11086,
+      "cached_input_tokens": 8832,
+      "output_tokens": 34
+    },
+    {
+      "case": "conversation",
+      "variant": "balanced",
+      "passes": true,
+      "skill_read_in_command_trace": false,
+      "command_items": 0,
+      "input_tokens": 11685,
+      "cached_input_tokens": 8832,
+      "output_tokens": 34
+    },
+    {
+      "case": "coding",
+      "variant": "balanced",
+      "passes": true,
+      "skill_read_in_command_trace": false,
+      "command_items": 2,
+      "input_tokens": 35900,
+      "cached_input_tokens": 32551,
+      "output_tokens": 204
+    },
+    {
+      "case": "coding",
+      "variant": "baseline",
+      "passes": false,
+      "skill_read_in_command_trace": false,
+      "command_items": 2,
+      "input_tokens": 34018,
+      "cached_input_tokens": 31285,
+      "output_tokens": 206
+    },
+    {
+      "case": "document-and-browser-captures",
+      "variant": "baseline",
+      "passes": true,
+      "skill_read_in_command_trace": false,
+      "command_items": 2,
+      "input_tokens": 34092,
+      "cached_input_tokens": 31240,
+      "output_tokens": 133
+    },
+    {
+      "case": "document-and-browser-captures",
+      "variant": "balanced",
+      "passes": true,
+      "skill_read_in_command_trace": false,
+      "command_items": 2,
+      "input_tokens": 35891,
+      "cached_input_tokens": 32438,
+      "output_tokens": 137
+    }
+  ]
+}
