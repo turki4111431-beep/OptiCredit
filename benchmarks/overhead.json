@@ -1,0 +1,21 @@
+{
+  "sha256": "1744da89b2724df9ca1edcb5d3e2f931cd10845fcd21cbb226dd330bd98d383a",
+  "bytes": {
+    "skill": 1105,
+    "native_safe_prefix": 31,
+    "native_balanced_prefix": 35,
+    "native_ultra_prefix": 32,
+    "inline_safe_prefix": 1146,
+    "inline_balanced_prefix": 1150,
+    "inline_ultra_prefix": 1147
+  },
+  "o200k_base": {
+    "skill": 214,
+    "native_safe_prefix": 8,
+    "native_balanced_prefix": 8,
+    "native_ultra_prefix": 8,
+    "inline_safe_prefix": 221,
+    "inline_balanced_prefix": 221,
+    "inline_ultra_prefix": 221
+  }
+}

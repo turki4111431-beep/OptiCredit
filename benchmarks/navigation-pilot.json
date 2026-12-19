@@ -1,0 +1,235 @@
+{
+  "spec": {
+    "model": "gpt-6-sol",
+    "reasoning": "medium",
+    "seed": 42,
+    "trials": 2,
+    "delivery": "native",
+    "retries": 0,
+    "concurrency": 1,
+    "timeout": 180,
+    "plan": [
+      {
+        "case": "navigation",
+        "trial": 1,
+        "order": [
+          "balanced",
+          "baseline"
+        ]
+      },
+      {
+        "case": "navigation",
+        "trial": 2,
+        "order": [
+          "baseline",
+          "balanced"
+        ]
+      }
+    ],
+    "instructions": {
+      "sha256": "9e937fb3aa9abfb8cc1fde82ddec97be51206300c53826a04247473c15fc08e9",
+      "bytes": {
+        "skill": 1110,
+        "native_safe_prefix": 31,
+        "native_balanced_prefix": 35,
+        "native_ultra_prefix": 32,
+        "inline_safe_prefix": 1151,
+        "inline_balanced_prefix": 1155,
+        "inline_ultra_prefix": 1152
+      },
+      "o200k_base": {
+        "skill": 216,
+        "native_safe_prefix": 8,
+        "native_balanced_prefix": 8,
+        "native_ultra_prefix": 8,
+        "inline_safe_prefix": 223,
+        "inline_balanced_prefix": 223,
+        "inline_ultra_prefix": 223
+      }
+    },
+    "source_id": "635a471b6e0428d670ad7ceb642f3cdfb76903f2c1776140fac4ca26ee2fb8c6",
+    "codex_cli": "codex-cli 0.179.0-alpha.5.1",
+    "python": "3.12.10",
+    "platform": "win32"
+  },
+  "rows": [
+    {
+      "case": "navigation",
+      "trial": 1,
+      "variant": "balanced",
+      "attempt": 1,
+      "status": "check_failed",
+      "passes": false,
+      "completed": true,
+      "total_tokens": 65204,
+      "activation": "unverified",
+      "cli_seconds": 13.516,
+      "input_tokens": 64792,
+      "output_tokens": 412,
+      "cached_input_tokens": 46919,
+      "reasoning_output_tokens": 61,
+      "uncached_input_tokens": 17873,
+      "observed_tokens": 65204,
+      "tool_calls": 9,
+      "command_items": 6,
+      "command_output_bytes": 15948,
+      "failed_tools": 0,
+      "repeated_commands": 0,
+      "skill_read_in_command_trace": false,
+      "exit_code": 0,
+      "quality": {
+        "json_object": true,
+        "correct_fields": [
+          "entry",
+          "profile",
+          "resolver",
+          "lane"
+        ],
+        "required": 5,
+        "extra_fields": 1
+      },
+      "seconds": 13.562
+    },
+    {
+      "case": "navigation",
+      "trial": 1,
+      "variant": "baseline",
+      "attempt": 1,
+      "status": "pass",
+      "passes": true,
+      "completed": true,
+      "total_tokens": 75577,
+      "activation": "control",
+      "cli_seconds": 17.875,
+      "input_tokens": 75162,
+      "output_tokens": 415,
+      "cached_input_tokens": 71118,
+      "reasoning_output_tokens": 93,
+      "uncached_input_tokens": 4044,
+      "observed_tokens": 75577,
+      "tool_calls": 10,
+      "command_items": 5,
+      "command_output_bytes": 3871,
+      "failed_tools": 1,
+      "repeated_commands": 0,
+      "skill_read_in_command_trace": false,
+      "exit_code": 0,
+      "quality": {
+        "json_object": true,
+        "correct_fields": [
+          "entry",
+          "profile",
+          "resolver",
+          "lane",
+          "capacity"
+        ],
+        "required": 5,
+        "extra_fields": 0
+      },
+      "seconds": 17.906
+    }
+  ],
+  "sessions": [
+    {
+      "starting_attempts": 0,
+      "max_trials": 2,
+      "max_tokens": 50000,
+      "accept_unknown": false
+    },
+    {
+      "starting_attempts": 1,
+      "max_trials": 2,
+      "max_tokens": 100000,
+      "accept_unknown": false
+    }
+  ],
+  "stop_reason": "max_trials",
+  "summary": {
+    "arms": {
+      "balanced": {
+        "tasks_attempted": 1,
+        "passes": 0,
+        "first_passes": 0,
+        "attempts": 1,
+        "retries": 0,
+        "statuses": {
+          "check_failed": 1
+        },
+        "activation": {
+          "unverified": 1
+        },
+        "observed_tokens": 65204,
+        "unknown_cost_attempts": 0,
+        "tokens_per_success": null,
+        "retry_tokens": 0,
+        "failed_attempt_observed_tokens": 65204,
+        "task_tokens": {
+          "n": 1,
+          "median": 65204,
+          "min": 65204,
+          "max": 65204
+        },
+        "elapsed_seconds": 13.562,
+        "input_tokens": 64792,
+        "output_tokens": 412,
+        "cached_input_tokens": 46919,
+        "uncached_input_tokens": 17873,
+        "reasoning_output_tokens": 61,
+        "tool_calls": 9,
+        "command_items": 6,
+        "command_output_bytes": 15948,
+        "failed_tools": 0,
+        "repeated_commands": 0
+      },
+      "baseline": {
+        "tasks_attempted": 1,
+        "passes": 1,
+        "first_passes": 1,
+        "attempts": 1,
+        "retries": 0,
+        "statuses": {
+          "pass": 1
+        },
+        "activation": {
+          "control": 1
+        },
+        "observed_tokens": 75577,
+        "unknown_cost_attempts": 0,
+        "tokens_per_success": 75577.0,
+        "retry_tokens": 0,
+        "failed_attempt_observed_tokens": 0,
+        "task_tokens": {
+          "n": 1,
+          "median": 75577,
+          "min": 75577,
+          "max": 75577
+        },
+        "elapsed_seconds": 17.906,
+        "input_tokens": 75162,
+        "output_tokens": 415,
+        "cached_input_tokens": 71118,
+        "uncached_input_tokens": 4044,
+        "reasoning_output_tokens": 93,
+        "tool_calls": 10,
+        "command_items": 5,
+        "command_output_bytes": 3871,
+        "failed_tools": 1,
+        "repeated_commands": 0
+      }
+    },
+    "paired_by_case": [
+      {
+        "case": "navigation",
+        "variant": "balanced",
+        "outcomes": {
+          "baseline_only_pass": 1,
+          "incomplete": 1
+        },
+        "matched_saving_tokens": {
+          "n": 0
+        },
+        "matched_net_tokens": null
+      }
+    ]
+  }
+}
